@@ -1,0 +1,17 @@
+# R
+.Rhistory
+.RData
+.Rproj.user/
+*.Rproj.user
+
+# Data (never commit restricted administrative data)
+data/
+*.dta
+*.csv
+*.sas7bdat
+*.parquet
+
+# Output
+output/
+tables/
+figures/
